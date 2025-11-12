@@ -1,0 +1,7 @@
+|=========================NOTA============================|
+|Reproducir desde el archivo "menu".                      |
+|Si se reproduce desde "principal", entra directamente al |
+|juego sin pasar por el menú.                             |
+|Saludos!                                                 |
+|                                 -Grupo 4(Leiva, Sillak) |
+|=========================================================|
